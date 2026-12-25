@@ -1,5 +1,3 @@
 {
-  "crons": [
-    { "path": "/api/cron/resumen-inscripciones", "schedule": "0 13 * * 5" }
-  ]
+  "crons": []
 }
